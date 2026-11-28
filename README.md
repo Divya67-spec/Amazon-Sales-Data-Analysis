@@ -83,5 +83,4 @@ Review counts may partly result from past sales.
 A non-significant result does not prove there is no association.
 Collection dates do not show when purchases happened, so they should not be read as sales trends.
 
-Place the dataset where the notebook's file path expects it.
-Open Amazon.ipynb and select Restart Kernel and Run Al
+
