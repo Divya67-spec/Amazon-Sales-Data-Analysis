@@ -37,6 +37,7 @@ Coupon
 Yes if the coupon text contains "with coupon", otherwise No (including missing values)
 Delivery dates
 Extracted standard and fastest delivery dates
+Outliers Detection: Removing outliers from bought_in_last_month
 # Discount=Listed_price - Selling_price (an amount, not a percentage)
 Unused columns
 Dropped product URL, image URL and the original badge and coupon columns
@@ -46,8 +47,8 @@ Data quality issue: commas in numbers
 The original review-count extraction stopped at the first comma, so 1,589 became 1. Removing commas first fixed this, including Indian-style grouping such as 1,19,218. After the fix, the review-count coefficient in the regression changed from negative to positive.
 Analysis
 # Exploratory data analysis
-# OLS regression on units bought (raw and log scale), with standard errors clustered by product title
-# Chi-square test of coupon status and Best Seller status
+ OLS regression on units bought (raw and log scale), with standard errors clustered by product title
+Chi-square test of coupon status and Best Seller status
 # Results
 Free delivery, coupon, discount and reviews
 Variable
