@@ -55,19 +55,19 @@ Variable
 Raw model (units)
 Log model
 Free delivery
--371 (p = 0.087)
-about 8.3% lower (p = 0.435)
+-151 (p = 0.012)
+about 8.3% lower (p = 0.384)
 Coupon
--228 (p = 0.524)
-about 77% higher (p = 0.008)
+305 (p = 0.004)
+about 96% higher (p = 0.008)
 Discount (per currency unit)
--0.35 (p = 0.299)
-not significant (p = 0.189)
+-0.096 (p = 0.012)
+not significant (p = 0.95)
 Reviews
-+118 per 1,000 reviews (p < 0.001)
++118 per 1,000 reviews (p < 0.000)
 about 26% higher per doubling, for large counts (p < 0.001)
-Neither model found sufficient evidence, at the 5% level, of an association between free delivery and units bought.
-The coupon result differed between the models. They differ in sales scale and in how review count enters (raw or log), so interpret it cautiously.
+Raw model found sufficient evidence, at the 5% level, of an association between free delivery and units bought however log model does not any significant effect at 5% level.
+The coupon result is similar between the models. It associates higher sales at 5% significance level.
 Log-model percentages refer to typical (geometric mean) units. Each estimate holds the other variables in that model fixed.
 Neither model shown here includes Rating.
 Both models use standard errors clustered by product title.
